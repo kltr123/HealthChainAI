@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "lib": ["deno.window"],
+    "strict": true
+  },
+  "imports": {
+    "@langchain/openai": "npm:@langchain/openai@0.3.0",
+    "@langchain/pinecone": "npm:@langchain/pinecone@0.1.0",
+    "@langchain/core": "npm:@langchain/core@0.3.0",
+    "langchain": "npm:langchain@0.3.0"
+  }
+}
+

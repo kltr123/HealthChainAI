@@ -1,0 +1,13 @@
+project_id = "gyiypnfwvnybunqanorr"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.process-document]
+verify_jwt = false
+
+[functions.medication-lookup]
+verify_jwt = false
+
+[functions.nutrition-lookup]
+verify_jwt = false
